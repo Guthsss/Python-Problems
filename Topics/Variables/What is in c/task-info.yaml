@@ -1,0 +1,9 @@
+type: string
+custom_name: What is in c?
+files:
+  - name: main.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/5860#comment
+status: Solved
+record: -1

@@ -1,0 +1,9 @@
+type: choice
+custom_name: Why use variables?
+files:
+  - name: main.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6585#comment
+status: Solved
+record: -1
