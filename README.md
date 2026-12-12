@@ -1,6 +1,6 @@
 # Python Problems
 
-Repositório de exercícios de programação em Python, organizado por tópicos. O projeto reúne problemas da Hyperskill que não são abertos junto ao projeto selecionado na plataforma.
+Este é um projeto de aprendizado em Python, desenvolvido durante meus estudos na plataforma Hyperskill, da JetBrains Academy. O repositório reúne exercícios organizados por tópicos e continuará sendo atualizado conforme avanço na plataforma e progrido com Python.
 
 ## Requisitos
 
