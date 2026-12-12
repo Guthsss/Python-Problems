@@ -1,0 +1,42 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+VirtualEnvironment/
+
+# Test, type-checker, and linter caches / reports
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Local JetBrains IDE data (keep shared project settings)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/httpRequests/
+.idea/VirtualEnvironment/
+.idea/.author_contents_storage_db*
+
+# Local Visual Studio Code settings
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
