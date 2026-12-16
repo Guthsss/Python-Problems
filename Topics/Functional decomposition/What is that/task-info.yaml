@@ -1,0 +1,9 @@
+type: choice
+custom_name: What is that?
+files:
+  - name: main.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/15770#comment
+status: Solved
+record: -1
