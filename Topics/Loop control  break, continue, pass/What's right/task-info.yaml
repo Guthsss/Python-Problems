@@ -1,0 +1,9 @@
+type: matching
+custom_name: What's right?
+files:
+  - name: main.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6603#comment
+status: Solved
+record: -1

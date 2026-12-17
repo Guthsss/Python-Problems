@@ -1,0 +1,9 @@
+type: fill-blanks
+custom_name: "Count to Ten: Avoid the Overflow Show!"
+files:
+  - name: main.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/48640#comment
+status: Solved
+record: -1
