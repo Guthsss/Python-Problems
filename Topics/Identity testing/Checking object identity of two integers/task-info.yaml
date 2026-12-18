@@ -5,8 +5,5 @@ files:
     learner_created: false
 feedback_link: https://hyperskill.org/learn/step/47147#comment
 status: Solved
-feedback:
-  message: <html>Correct solution</html>
-  time: "Fri, 18 Dec 2026 04:51:35 UTC"
 record: -1
 submission_language: python3
