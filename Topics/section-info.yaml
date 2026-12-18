@@ -14,3 +14,5 @@ content:
   - "Function, arguments and parameters"
   - Functional decomposition
   - "Loop control  break, continue, pass"
+  - Importing modules
+  - Identity testing
